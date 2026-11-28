@@ -66,7 +66,7 @@
             </tr>
             <tr>
                 <td>
-                    <a href="https://github.com/yorha-dev/llama4dart">llama4dart</a>
+                    <a href="https://github.com/yorha-dev/llamacpp4dart">llamacpp4dart</a>
                 </td>
                 <td>
                     Dart bindings for Llama.cpp focusing the Android ecosystem.
