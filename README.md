@@ -22,7 +22,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/joão-pedro-coutinho-)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jp-coutinho-dev)
 [![Repositories](https://img.shields.io/badge/GitHub-black.svg?logo=github&logoColor=white)](https://github.com/yorha-dev?tab=repositories)
 
 </div>
@@ -49,7 +49,7 @@
             <tr>
                 <th>Project</th>
                 <th>Description</th>
-                <th>Tecnology</th>
+                <th>Technology</th>
             </tr>
         </thead>
         <tbody>
