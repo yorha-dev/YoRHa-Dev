@@ -102,37 +102,37 @@
           fill="#C6C1A9"/>
     
             <rect x="22.000" y="112"
-                  width="394.439"
+                  width="394.235"
                   height="16"
                   fill="#777568"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="416.439" y="112"
-                  width="82.794"
+            <rect x="416.235" y="112"
+                  width="83.038"
                   height="16"
                   fill="#B98275"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="499.232" y="112"
-                  width="33.688"
+            <rect x="499.273" y="112"
+                  width="33.671"
                   height="16"
                   fill="#B8A16C"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="532.920" y="112"
-                  width="18.330"
+            <rect x="532.944" y="112"
+                  width="18.320"
                   height="16"
                   fill="#E4D38D"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="551.250" y="112"
-                  width="9.993"
+            <rect x="551.264" y="112"
+                  width="9.988"
                   height="16"
                   fill="#F0E8C9"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="561.243" y="112"
-                  width="16.757"
+            <rect x="561.252" y="112"
+                  width="16.748"
                   height="16"
                   fill="#A7A084"
                   clip-path="url(#bar-clip)"/>
@@ -146,7 +146,7 @@
               font-family="monospace"
               font-size="11">
 
-          Dart 70.94%
+          Dart 70.91%
 
         </text>
         
@@ -159,7 +159,7 @@
               font-family="monospace"
               font-size="11">
 
-          Python 14.89%
+          Python 14.93%
 
         </text>
         
