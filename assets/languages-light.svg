@@ -6,8 +6,8 @@
 
       
     <rect width="600" height="253"
-          fill="#D9D4B9"
-          stroke="#AAA58F"/>
+          fill="#C4C0A4"
+          stroke="#47443B"/>
     
     <defs>
 
@@ -16,7 +16,7 @@
 
         <path d="M 18 0 L 0 0 0 18"
               fill="none"
-              stroke="#BDB8A1"
+              stroke="#B4B097"
               stroke-width="0.5"/>
 
       </pattern>
@@ -25,7 +25,7 @@
                patternUnits="userSpaceOnUse">
 
         <circle cx="1" cy="1" r="0.6"
-                fill="#696657"/>
+                fill="#625E50"/>
 
       </pattern>
 
@@ -46,7 +46,7 @@
           fill="url(#dots)" opacity="0.12"/>
     
     <text x="22" y="19"
-          fill="#696657"
+          fill="#625E50"
           font-family="monospace"
           font-size="9">
 
@@ -56,7 +56,7 @@
 
     <text x="578" y="19"
           text-anchor="end"
-          fill="#77715F"
+          fill="#48453C"
           font-family="monospace"
           font-size="9">
 
@@ -66,10 +66,10 @@
     
     <line x1="22" y1="29"
           x2="578" y2="29"
-          stroke="#AAA58F"/>
+          stroke="#47443B"/>
     
     <text x="22" y="61"
-          fill="#36352E"
+          fill="#48453C"
           font-family="monospace"
           font-size="25"
           font-weight="bold">
@@ -79,7 +79,7 @@
     </text>
     
     <text x="22" y="91"
-          fill="#696657"
+          fill="#625E50"
           font-family="monospace"
           font-size="9">
 
@@ -89,7 +89,7 @@
 
     <text x="578" y="91"
           text-anchor="end"
-          fill="#696657"
+          fill="#625E50"
           font-family="monospace"
           font-size="9">
 
@@ -99,76 +99,76 @@
     
     <rect x="22" y="112"
           width="556" height="16"
-          fill="#C6C1A9"/>
+          fill="#716F5F"/>
     
             <rect x="22.000" y="112"
-                  width="394.235"
+                  width="394.207"
                   height="16"
-                  fill="#777568"
+                  fill="#786D56"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="416.235" y="112"
-                  width="83.038"
+            <rect x="416.207" y="112"
+                  width="83.072"
                   height="16"
-                  fill="#B98275"
+                  fill="#BB8B6E"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="499.273" y="112"
-                  width="33.671"
+            <rect x="499.279" y="112"
+                  width="33.668"
                   height="16"
-                  fill="#B8A16C"
+                  fill="#BBAD89"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="532.944" y="112"
-                  width="18.320"
+            <rect x="532.947" y="112"
+                  width="18.319"
                   height="16"
-                  fill="#E4D38D"
+                  fill="#D5CD8D"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="551.264" y="112"
-                  width="9.988"
+            <rect x="551.266" y="112"
+                  width="9.987"
                   height="16"
-                  fill="#F0E8C9"
+                  fill="#D9D3C4"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="561.252" y="112"
-                  width="16.748"
+            <rect x="561.253" y="112"
+                  width="16.747"
                   height="16"
-                  fill="#A7A084"
+                  fill="#8F8B7C"
                   clip-path="url(#bar-clip)"/>
             
         <rect x="22.0" y="148"
               width="11" height="11"
-              fill="#777568"/>
+              fill="#786D56"/>
 
         <text x="40.0" y="158"
-              fill="#36352E"
+              fill="#48453C"
               font-family="monospace"
               font-size="11">
 
-          Dart 70.91%
+          Dart 70.90%
 
         </text>
         
         <rect x="300.0" y="148"
               width="11" height="11"
-              fill="#B98275"/>
+              fill="#BB8B6E"/>
 
         <text x="318.0" y="158"
-              fill="#36352E"
+              fill="#48453C"
               font-family="monospace"
               font-size="11">
 
-          Python 14.93%
+          Python 14.94%
 
         </text>
         
         <rect x="22.0" y="175"
               width="11" height="11"
-              fill="#B8A16C"/>
+              fill="#BBAD89"/>
 
         <text x="40.0" y="185"
-              fill="#36352E"
+              fill="#48453C"
               font-family="monospace"
               font-size="11">
 
@@ -178,23 +178,23 @@
         
         <rect x="300.0" y="175"
               width="11" height="11"
-              fill="#E4D38D"/>
+              fill="#D5CD8D"/>
 
         <text x="318.0" y="185"
-              fill="#36352E"
+              fill="#48453C"
               font-family="monospace"
               font-size="11">
 
-          CMake 3.30%
+          CMake 3.29%
 
         </text>
         
         <rect x="22.0" y="202"
               width="11" height="11"
-              fill="#F0E8C9"/>
+              fill="#D9D3C4"/>
 
         <text x="40.0" y="212"
-              fill="#36352E"
+              fill="#48453C"
               font-family="monospace"
               font-size="11">
 
@@ -204,10 +204,10 @@
         
         <rect x="300.0" y="202"
               width="11" height="11"
-              fill="#A7A084"/>
+              fill="#8F8B7C"/>
 
         <text x="318.0" y="212"
-              fill="#36352E"
+              fill="#48453C"
               font-family="monospace"
               font-size="11">
 
@@ -217,10 +217,10 @@
         
     <line x1="22" y1="223"
           x2="578" y2="223"
-          stroke="#AAA58F"/>
+          stroke="#47443B"/>
 
     <text x="22" y="240"
-          fill="#77715F"
+          fill="#48453C"
           font-family="monospace"
           font-size="9">
 
@@ -230,7 +230,7 @@
 
     <text x="578" y="240"
           text-anchor="end"
-          fill="#696657"
+          fill="#625E50"
           font-family="monospace"
           font-size="9">
 
