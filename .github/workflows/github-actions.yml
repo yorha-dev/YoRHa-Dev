@@ -33,8 +33,10 @@ jobs:
 
       - name: Generate SVG
         working-directory: generator
+        env:
+          GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
         run: |
-          python generator.py --username yorha-dev
+          python generator.py --username yorha-dev --card both
 
       - name: Update profile card
         run: |
