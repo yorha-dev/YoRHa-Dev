@@ -319,7 +319,7 @@
     />
 </picture>
 
-<div align="center">
+<!-- <div align="center">
     <h2>LANGUAGE DISTRIBUTION</h2>
     <picture>
         <source media="(prefers-color-scheme: dark)"
@@ -329,6 +329,47 @@
         <img src="assets/languages-dark.svg" width="100%"
             alt="Most Used Languages" onerror="this.remove()"/>
     </picture>
-</div>
+    <h2>CONTRIBUTIONS</h2>
+    <picture>
+        <source media="(prefers-color-scheme: dark)"
+            srcset="assets/contributions-dark.svg"/>
+        <source media="(prefers-color-scheme: light)"
+            srcset="assets/contributions-light.svg"/>
+        <img src="assets/contributions-dark.svg" width="100%"
+            alt="Contributions" onerror="this.remove()"/>
+    </picture>
+</div> -->
+
+<h2 align=center>
+    STATISTICS
+</h2>
+
+<table align=center>
+  <tr>
+    <td>
+        <!-- <h2>LANGUAGE DISTRIBUTION</h2> -->
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+                srcset="assets/languages-dark.svg"/>
+            <source media="(prefers-color-scheme: light)"
+                srcset="assets/languages-light.svg"/>
+            <img src="assets/languages-dark.svg" width="100%"
+                alt="Most Used Languages" onerror="this.remove()"/>
+        </picture>
+    </td>
+    <td>
+        <!-- <h2>CONTRIBUTIONS</h2> -->
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+                srcset="assets/contributions-dark.svg"/>
+            <source media="(prefers-color-scheme: light)"
+                srcset="assets/contributions-light.svg"/>
+            <img src="assets/contributions-dark.svg" width="100%"
+                alt="Contributions" onerror="this.remove()"/>
+        </picture>
+    </td>
+  </tr>
+</table>
+
 
 #### Glory to Mankind
