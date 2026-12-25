@@ -3,13 +3,13 @@
         <picture>
             <source
                 media="(prefers-color-scheme: dark)"
-                srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&pause=1000&color=D6D3C8&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+John"
+                srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&pause=1000&color=D7D7D7&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+John"
             />
             <source
                 media="(prefers-color-scheme: light)"
-                srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&pause=1000&color=292923&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+John"
+                srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&pause=1000&color=48453C&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+John"
             />
-            <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&pause=1000&color=D6D3C8&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+John" alt="Typing SVG" />
+            <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&pause=1000&color=D7D7D7&center=true&vCenter=true&width=435&lines=Hi+there!+I'm+John" alt="Typing SVG" />
         </picture>
     </a>
     <h3>
@@ -119,98 +119,98 @@
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/Python-292923.svg?logo=python&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/Python-48453C.svg?logo=python&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/Python-D6D3C8.svg?logo=python&logoColor=292923"
+        srcset="https://img.shields.io/badge/Python-D7D7D7.svg?logo=python&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/Python-292923.svg?logo=python&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/Python-48453C.svg?logo=python&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/Dart-292923.svg?logo=dart&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/Dart-48453C.svg?logo=dart&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/Dart-D6D3C8.svg?logo=dart&logoColor=292923"
+        srcset="https://img.shields.io/badge/Dart-D7D7D7.svg?logo=dart&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/Dart-292923.svg?logo=dart&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/Dart-48453C.svg?logo=dart&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/-292923.svg?logo=c&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/-48453C.svg?logo=c&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/-D6D3C8.svg?logo=c&logoColor=292923"
+        srcset="https://img.shields.io/badge/-D7D7D7.svg?logo=c&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/-292923.svg?logo=c&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/-48453C.svg?logo=c&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/C++-292923.svg?logo=cplusplus&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/C++-48453C.svg?logo=cplusplus&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/C++-D6D3C8.svg?logo=cplusplus&logoColor=292923"
+        srcset="https://img.shields.io/badge/C++-D7D7D7.svg?logo=cplusplus&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/C++-292923.svg?logo=cplusplus&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/C++-48453C.svg?logo=cplusplus&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/JavaScript-292923.svg?logo=javascript&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/JavaScript-48453C.svg?logo=javascript&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/JavaScript-D6D3C8.svg?logo=javascript&logoColor=292923"
+        srcset="https://img.shields.io/badge/JavaScript-D7D7D7.svg?logo=javascript&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/JavaScript-292923.svg?logo=javascript&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/JavaScript-48453C.svg?logo=javascript&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/HTML-292923.svg?logo=html&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/HTML-48453C.svg?logo=html&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/HTML-D6D3C8.svg?logo=html&logoColor=292923"
+        srcset="https://img.shields.io/badge/HTML-D7D7D7.svg?logo=html&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/HTML-292923.svg?logo=html&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/HTML-48453C.svg?logo=html&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/SQL-292923.svg?logo=sql&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/SQL-48453C.svg?logo=sql&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/SQL-D6D3C8.svg?logo=sql&logoColor=292923"
+        srcset="https://img.shields.io/badge/SQL-D7D7D7.svg?logo=sql&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/SQL-292923.svg?logo=sql&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/SQL-48453C.svg?logo=sql&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
@@ -220,28 +220,28 @@
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/Flutter-292923.svg?logo=flutter&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/Flutter-48453C.svg?logo=flutter&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/Flutter-D6D3C8.svg?logo=flutter&logoColor=292923"
+        srcset="https://img.shields.io/badge/Flutter-D7D7D7.svg?logo=flutter&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/Flutter-292923.svg?logo=flutter&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/Flutter-48453C.svg?logo=flutter&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/FastAPI-292923.svg?logo=fastapi&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/FastAPI-48453C.svg?logo=fastapi&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/FastAPI-D6D3C8.svg?logo=fastapi&logoColor=292923"
+        srcset="https://img.shields.io/badge/FastAPI-D7D7D7.svg?logo=fastapi&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/FastAPI-292923.svg?logo=fastapi&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/FastAPI-48453C.svg?logo=fastapi&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
@@ -251,70 +251,70 @@
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/Linux-292923.svg?logo=linux&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/Linux-48453C.svg?logo=linux&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/Linux-D6D3C8.svg?logo=linux&logoColor=292923"
+        srcset="https://img.shields.io/badge/Linux-D7D7D7.svg?logo=linux&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/Linux-292923.svg?logo=linux&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/Linux-48453C.svg?logo=linux&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/PostgreSQL-292923.svg?logo=postgresql&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/PostgreSQL-48453C.svg?logo=postgresql&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/PostgreSQL-D6D3C8.svg?logo=postgresql&logoColor=292923"
+        srcset="https://img.shields.io/badge/PostgreSQL-D7D7D7.svg?logo=postgresql&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/PostgreSQL-292923.svg?logo=postgresql&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/PostgreSQL-48453C.svg?logo=postgresql&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/SQLite-292923.svg?logo=sqlite&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/SQLite-48453C.svg?logo=sqlite&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/SQLite-D6D3C8.svg?logo=sqlite&logoColor=292923"
+        srcset="https://img.shields.io/badge/SQLite-D7D7D7.svg?logo=sqlite&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/SQLite-292923.svg?logo=sqlite&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/SQLite-48453C.svg?logo=sqlite&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/Git-292923.svg?logo=git&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/Git-48453C.svg?logo=git&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/Git-D6D3C8.svg?logo=git&logoColor=292923"
+        srcset="https://img.shields.io/badge/Git-D7D7D7.svg?logo=git&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/Git-292923.svg?logo=git&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/Git-48453C.svg?logo=git&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://img.shields.io/badge/Docker-292923.svg?logo=docker&logoColor=D6D3C8"
+        srcset="https://img.shields.io/badge/Docker-48453C.svg?logo=docker&logoColor=D7D7D7"
     />
     <source
         media="(prefers-color-scheme: light)"
-        srcset="https://img.shields.io/badge/Docker-D6D3C8.svg?logo=docker&logoColor=292923"
+        srcset="https://img.shields.io/badge/Docker-D7D7D7.svg?logo=docker&logoColor=48453C"
     />
     <img
-        src="https://img.shields.io/badge/Docker-292923.svg?logo=docker&logoColor=D6D3C8"
+        src="https://img.shields.io/badge/Docker-48453C.svg?logo=docker&logoColor=D7D7D7"
         alt="Typing SVG"
     />
 </picture>
