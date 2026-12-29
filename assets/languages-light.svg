@@ -102,13 +102,13 @@
           fill="#716F5F"/>
     
             <rect x="22.000" y="112"
-                  width="367.981"
+                  width="367.982"
                   height="16"
                   fill="#786D56"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="389.981" y="112"
-                  width="114.535"
+            <rect x="389.982" y="112"
+                  width="114.534"
                   height="16"
                   fill="#BB8B6E"
                   clip-path="url(#bar-clip)"/>
@@ -125,7 +125,7 @@
                   fill="#D5CD8D"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="553.045" y="112"
+            <rect x="553.044" y="112"
                   width="9.323"
                   height="16"
                   fill="#D9D3C4"
